@@ -1,10 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { SceneImage, ConsistencyResult } from '@/lib/types';
 
-export const config = {
-  api: { bodyParser: { sizeLimit: '20mb' } },
-};
-
 const QWEN_URL = 'https://aihub.i-screammedia.com/vllm/v1/vision/completions';
 const AIHUB_KEY = 'dGVzdC1jbGllbnQtMDE6dGVzdC1zZWNyZXQtMjAyNiE=';
 
